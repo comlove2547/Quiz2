@@ -29,7 +29,7 @@ export default {
     return {
       books: []
     }
-  },
+  }, 
   async created () {
     this.refreshData()
   },
